@@ -69,4 +69,5 @@ Now, this script will always emit two hume info messages, one at the start and o
 
 As you can see, we declare hume to be agnostic because it doesn't care HOW you write your sysadmin scripts (well, besides bash, although you could easily import the hume module from your python scripts and just use it, just saying...).
 
-Now, let's see the humed daemon, which receivs the hume messages and does the useful thing.
+Now, let's see the humed daemon, which receivs the hume messages and does the useful thing. Check out the next page, [[How to install hume|how-to-install-hume]].
+
