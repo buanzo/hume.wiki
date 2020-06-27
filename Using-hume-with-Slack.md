@@ -24,5 +24,14 @@ Now that you have the webhook url:
 
 Presto, your hume messages will arrive in the designated channel!
 
-I am working on adding level-based routing, so you could have channels for different error levels, with corresponding notification settings. You dont want to get notifications for informational messages, but you do for error, critical. That kind of things. Also, I need to work on how mentioning groups and users work from within webhook messages. This way you could force a notification to appear at the hume command level.
+But that can be noisy, so humed also supports level-based routing. That means you can have channels for messages that indicate a specific error level such as warning, error, critical or debug. All ok/info messages will go to the default channel, which you could mute.
+
+For instance, create channels for error and critical levels, take a note of the webhook URLs, then:
+
+    sudo humeconfig --slack $WEBHOOK_URL --slack-error $ERROR_WEBHOOK_URL --slack-critical $CRITICAL_WEBHOOK_URL
+    sudo systemctl restart humed
+
+The above configuration will route error and critical level messages to the corresponding slack channel. All other messages will to the default channel indicated with --slack.
+
+The Slack API supports mentioning groups and users, so I will add humed/humeconfig functionality reflecting that. This way you could force a notification to appear at the hume command level.
 
