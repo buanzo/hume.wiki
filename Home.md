@@ -8,4 +8,5 @@ Welcome, thank you for your interest in hume. If you are reading this you probab
 * [[What is hume?|what-is-hume]]
 * [[How to install it|how-to-install-hume]]
 * [[Integration example: Slack|using-hume-with-slack]]
+* [[Installing and configuring humed using cloud-init|Hume-configuration-with-cloud-init]]
 
