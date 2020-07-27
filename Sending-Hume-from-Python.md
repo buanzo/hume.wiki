@@ -13,4 +13,5 @@ If instead of using the hume command line tool you would rather integrate it in 
 
 And that's it.
 
+If you run hume --help you will see each parameter that can be set in the msg dictionary. For instance, 'verbose': True.
 
